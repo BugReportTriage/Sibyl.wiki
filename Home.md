@@ -7,7 +7,7 @@ Use http://www.jsonschema2pojo.org/
 
 **Package:** ca.uleth.bugtriage.sibyl.report.bugzilla.json
 
-**Class name:** Bugs
+**Class name:** BugReports
 
 **Source Type:** JSON
 
